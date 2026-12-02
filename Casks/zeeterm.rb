@@ -1,6 +1,6 @@
 cask "zeeterm" do
-  version "1.0.6"
-  sha256 "5a84db22d803ae6f8fac4afccdf05dd4f2218d0be0d392a62c8f81ec11ee639e"
+  version "1.1.4"
+  sha256 "e51cac478ad507870600f34aeb46c46d3c7859a53b5f528b033f9ea40f73c1a0"
 
   url "https://github.com/MoeShinX/ZeeTerm/releases/download/v#{version}/ZeeTerm-#{version}-macos-arm64.zip"
   name "ZeeTerm"
